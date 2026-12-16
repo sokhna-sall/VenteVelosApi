@@ -6,7 +6,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "marque")
+@Table(name = "marque", catalog = "production")
 @Getter
 @Setter
 @NoArgsConstructor

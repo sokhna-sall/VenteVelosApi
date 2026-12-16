@@ -7,7 +7,7 @@ import lombok.Setter;
 import java.math.BigDecimal;
 
 @Entity
-@Table(name = "produit")
+@Table(name = "produit", catalog = "production")
 @Getter
 @Setter
 @NoArgsConstructor
