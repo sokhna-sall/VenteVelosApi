@@ -8,7 +8,7 @@ public record EmployeSimple(
         String nom,
         String email,
         String telephone,
-        Boolean actif
+        Byte actif
 ) {
     public static EmployeSimple from(Employe e) {
         return new EmployeSimple(
