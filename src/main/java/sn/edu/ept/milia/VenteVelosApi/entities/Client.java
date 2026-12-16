@@ -13,10 +13,6 @@ public class Client extends Personne {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    private String adresse;
-    private String ville;
-    private String etat;
-
-    @Column(name = "CODE_ZIP")
-    private String codeZip;
+    @Embedded
+    private Adresse adresse;
 }
